@@ -1,5 +1,7 @@
 # 🚀 Taskly | Master Your Missions
 
+[![CI](https://github.com/harshith1432/Task-Manager-App/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Task-Manager-App/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 **Taskly** is a premium, multi-user Task Management Web Application designed for high-performance individuals. It combines a stunning "Glassmorphism v2" aesthetic with real-time WhatsApp notifications to ensure you never miss a deadline.
 
 ## ✨ Key Features
